@@ -1,0 +1,25 @@
+{
+  "name": "monorepo",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "TypeScript monorepo starter with pnpm workspaces and Turborepo (or Nx): apps (web, API, mobile) and shared packages (ui, data, utils, config), layered package boundaries, shared tsconfig/eslint, remote caching, affected-only CI, internal package versioning with Changesets, and Docker builds per app. Spec-driven, with skeleton",
+  "image": "assets/icon.png",
+  "layers": [
+    "frontend",
+    "backend",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "pnpm workspaces",
+    "Turborepo",
+    "Nx (alternative)",
+    "Changesets",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in vercel/turborepo examples, nrwl/nx (module boundaries, affected), changesets/changesets, the pnpm workspace docs and large public monorepos such as cal.com and the shadcn/ui repo (no code copied)"
+}
